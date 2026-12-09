@@ -1,0 +1,11 @@
+# Notes
+- Fixed city alias matching so capitalization and extra spaces do not matter.
+- Fixed experience parsing to use the lowest number in ranges such as 0-2 and 1-3.
+- Kept fresher eligibility at jobs accepting 0 or 1 years, including internships.
+- Made duplicate detection case-insensitive for company, title, and normalized city.
+- Canonicalized URLs by ignoring common tracking query parameters and fragments.
+- Added search(jobs, city=None, role_contains=None, fresher_only=True).
+- Added Flask GET /jobs with city and q filters; results are newest first.
+- Added GET /health for a simple service check.
+- Kept the supplied tests and job dataset unchanged.
+- Not implemented: pagination, database persistence, authentication, and deployment.
